@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gemy yt</title>
+<meta name="description" content="لوحة قناتَي «الأرقام بتتكلم» و«سر وراه حكايه»: أحدث الفيديوهات المنشورة وأرقامها العامة.">
+<meta name="theme-color" content="#171717">
+<meta name="color-scheme" content="light">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./favicon.ico" sizes="16x16 24x24 32x32 48x48 64x64">
+<link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="./apple-touch-icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Gemy yt">
+<link rel="stylesheet" href="./app.css">
+</head>
+<body>
+<div class="splash" id="splash" aria-hidden="true">
+    <div class="splash-mark"></div>
+    <div class="splash-name" dir="ltr">Gemy yt</div>
+</div>
+<header class="appbar">
+    <div class="appbar-inner">
+        <div class="appbar-titles">
+            <h1><bdi dir="ltr">Gemy yt</bdi></h1>
+            <p id="updated">فيديوهات يوتيوب المنشورة</p>
+        </div>
+        <button class="appbar-refresh" id="refresh" type="button" aria-label="تحديث البيانات"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.1 6M20 4v7h-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+</header>
+<div id="offline" class="offline-flag" role="status">أنت أوفلاين. دي آخر نسخة محفوظة من <bdi dir="ltr">Gemy yt</bdi>.</div>
+<button id="install" class="studio-action app-install" type="button" hidden>تثبيت <bdi dir="ltr">Gemy yt</bdi></button>
+<main id="app" class="app"><p role="status">بنحمّل الفيديوهات…</p></main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="./oauth-config.js"></script>
+<script src="./analytics.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
